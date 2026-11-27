@@ -1,6 +1,5 @@
 ## Hi there 👋
-Rom hacker, currently working on updating my previous sonic rom hacks
-Conic Winter Adventures is paused for now, old repo is public!
+meow
 <!--
 **ConiNight/ConiNight** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
